@@ -1,0 +1,14 @@
+[
+  {
+    "id": "bm1",
+    "video_path": "sample_data/generated/demo_input.mp4",
+    "brief": "剪成60秒竖屏短视频，强调冲突和反转，节奏快",
+    "target_duration": 60
+  },
+  {
+    "id": "bm2",
+    "video_path": "sample_data/generated/demo_input_2.mp4",
+    "brief": "剪成30秒短视频，突出情绪高点和人物A",
+    "target_duration": 30
+  }
+]

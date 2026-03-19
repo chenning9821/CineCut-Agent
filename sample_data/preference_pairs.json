@@ -1,0 +1,59 @@
+[
+  {
+    "source": "synthetic",
+    "winner": {
+      "candidate_id": "A-60",
+      "strategy": "semantic_relevance",
+      "target_duration": 60,
+      "clips": [
+        {"shot_id": "s0001", "start": 0.0, "end": 8.0, "reason": "conflict setup", "transition": "cut", "narrative_role": "setup"},
+        {"shot_id": "s0004", "start": 12.0, "end": 24.0, "reason": "emotion peak conflict", "transition": "hard-cut", "narrative_role": "conflict"},
+        {"shot_id": "s0008", "start": 30.0, "end": 46.0, "reason": "reveal payoff", "transition": "crossfade", "narrative_role": "payoff"}
+      ],
+      "total_duration": 36.0,
+      "total_score": 0.82,
+      "score_breakdown": {"brief_satisfaction": 0.85}
+    },
+    "loser": {
+      "candidate_id": "neg-1",
+      "strategy": "slow_pacing",
+      "target_duration": 60,
+      "clips": [
+        {"shot_id": "s0001", "start": 0.0, "end": 20.0, "reason": "generic visual content", "transition": "cut", "narrative_role": "setup"},
+        {"shot_id": "s0001", "start": 20.0, "end": 40.0, "reason": "generic visual content", "transition": "cut", "narrative_role": "setup"},
+        {"shot_id": "s0001", "start": 40.0, "end": 60.0, "reason": "generic visual content", "transition": "cut", "narrative_role": "setup"}
+      ],
+      "total_duration": 60.0,
+      "total_score": 0.4,
+      "score_breakdown": {"brief_satisfaction": 0.2}
+    }
+  },
+  {
+    "source": "weak_rule",
+    "winner": {
+      "candidate_id": "B-30",
+      "strategy": "pacing_emotion_peak",
+      "target_duration": 30,
+      "clips": [
+        {"shot_id": "s0002", "start": 6.0, "end": 12.0, "reason": "fast hook", "transition": "hard-cut", "narrative_role": "tension"},
+        {"shot_id": "s0005", "start": 18.0, "end": 24.0, "reason": "high emotion", "transition": "hard-cut", "narrative_role": "conflict"},
+        {"shot_id": "s0009", "start": 27.0, "end": 33.0, "reason": "payoff", "transition": "cut", "narrative_role": "payoff"}
+      ],
+      "total_duration": 18.0,
+      "total_score": 0.78,
+      "score_breakdown": {"pacing": 0.9}
+    },
+    "loser": {
+      "candidate_id": "neg-2",
+      "strategy": "wrong_order",
+      "target_duration": 30,
+      "clips": [
+        {"shot_id": "s0009", "start": 27.0, "end": 33.0, "reason": "payoff", "transition": "cut", "narrative_role": "payoff"},
+        {"shot_id": "s0002", "start": 6.0, "end": 12.0, "reason": "late setup", "transition": "cut", "narrative_role": "setup"}
+      ],
+      "total_duration": 12.0,
+      "total_score": 0.45,
+      "score_breakdown": {"coherence": 0.3}
+    }
+  }
+]

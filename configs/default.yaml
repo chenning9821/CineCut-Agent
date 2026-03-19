@@ -1,0 +1,34 @@
+pipeline:
+  allow_reorder_default: false
+  duration_targets: [30, 60, 90]
+  duration_tolerance: 3
+  max_candidates_exported: 9
+
+memory:
+  shot_detect_threshold: 28.0
+  fallback_shot_step_seconds: 4.0
+  scene_group_size: 4
+
+retrieval:
+  top_k: 12
+  iterative_subqueries: 3
+
+critic:
+  weight_brief: 0.28
+  weight_coherence: 0.22
+  weight_pacing: 0.20
+  weight_diversity: 0.18
+  weight_redundancy: 0.12
+
+reranker:
+  model: pairwise_logistic
+  feature_names:
+    - semantic_relevance
+    - narrative_coverage
+    - emotion_peak_coverage
+    - dialogue_density
+    - shot_diversity
+    - aesthetic_score
+    - redundancy_penalty
+    - duration_penalty
+    - brief_constraint_satisfaction
